@@ -2,13 +2,13 @@ pipeline {
     agent any
 
     environment {
-        KUBECONFIG = 'C:\\Users\\Sreen\\.kube\\config' // <-- Update for your system
+        KUBECONFIG = 'C:\\Users\\Sreen\\.kube\\config' // <-- Ensure this is correct for your Jenkins node
     }
 
     stages {
         stage('Checkout') {
             steps {
-                git 'https://github.com/vickey-k/k8s-deploy.git'
+                git branch: 'main', url: 'https://github.com/vickey-k/k8s-deploy.git'
             }
         }
 
