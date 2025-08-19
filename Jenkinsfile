@@ -16,6 +16,7 @@ pipeline {
             steps {
                 bat 'kubectl apply -f k8s/deploy.yaml'
                 bat 'kubectl apply -f k8s/svc.yaml'
+		bat 'kubectl apply -f k8s/stateful.yaml' 
             }
         }
     }
